@@ -1,4 +1,4 @@
-# Bilgisayar Ağları | Öğrenci Rehberi
+# Bilgisayar Ağları 
 
 **Bursa Uludağ Üniversitesi · Bilgisayar Mühendisliği · Doç. Dr. Murtaza Cicioğlu**
 
@@ -8,7 +8,7 @@ Dersi bir web sayfasının nasıl açıldığından başlayarak, o isteği taş�
 
 1. [Haftalık çalışma rotasına](HAFTALIK.md) bakın.
 2. Bu depoyu GitHub’dan **Code → Download ZIP** ile indirin ve içindeki klasörde terminal açın.
-3. Python 3.10+ ile aşağıdaki ilk deneyi çalıştırın. Ek paket, yönetici yetkisi ve deney sırasında internet gerekmez.
+3. Python 3.10+ ile aşağıdaki ilk deneyi çalıştırın.
 
 ```sh
 python lab.py gecikme
